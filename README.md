@@ -29,7 +29,7 @@ My Python solutions to days 1 to 23 of [Striver's SDE Sheet](https://takeuforwar
 | 22 | [Binary Trees Misc](Binary%20Trees%20Misc%20-%20Day%2022) | 1 |
 | 23 | [Graphs](Graphs%20-%20Day%2023) | 6 |
 
-The Day 12 folder holds bit-manipulation problems; the sheet's trie problems are not included. Days 24 to 30 (mostly dynamic programming and advanced graphs) are not done yet.
+The Day 12 folder holds bit-manipulation problems; the sheet's trie problems are not included. Days 24 to 30 (mostly dynamic programming and advanced graphs) were not attempted.
 
 ## How each file is written
 - Each file starts with a link to the problem (mostly LeetCode and GeeksforGeeks, plus a few from Coding Ninjas and SPOJ).
